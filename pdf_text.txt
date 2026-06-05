@@ -1,0 +1,18 @@
+--- PAGE 1 ---
+HOMEWORK01 
+Migrations and Model! 
+✓ Please create the migrations and model according to the ERD diagram. 
+✓ When submitting on Google Classroom, please remove folder named vendor. 
+ 
+ 
+ 
+ 
+ 
+ 
+@PNC 
+ 
+ 
+ 
+ 
+
+
